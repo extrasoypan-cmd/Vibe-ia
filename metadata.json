@@ -1,0 +1,6 @@
+{
+  "name": "VIBE AI",
+  "description": "Analiza tus fotografías localmente en el navegador y descubre canciones reales en modo Match o Contraste sin subir archivos ni pagar APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
