@@ -47,10 +47,10 @@ export const SONG_CATALOG: Song[] = [
     character: 'Explosión grunge cruda con máxima descarga energética.',
   },
   {
-    id: 'rock-08', title: 'Ojos Así', artist: 'Café Tacvba', album: 'Cuatro Caminos', year: 2003, genre: 'Rock', bpm: 108,
-    vector: { energy: 0.74, valence: 0.76, warmth: 0.82, brightness: 0.74, tension: 0.34, acousticness: 0.42 },
-    cues: ['cálido', 'vibrante', 'atardecer', 'textura rica'],
-    character: 'Ritmica mestiza y texturas luminosas de rock mexicano.',
+    id: 'rock-08', title: 'Eres', artist: 'Café Tacvba', album: 'Cuatro Caminos', year: 2003, genre: 'Rock', bpm: 75,
+    vector: { energy: 0.56, valence: 0.72, warmth: 0.82, brightness: 0.68, tension: 0.24, acousticness: 0.54 },
+    cues: ['cálido', 'atardecer', 'melancólico', 'minimalista'],
+    character: 'Balada romántica cálida y cercana de rock alternativo mexicano.',
   },
   {
     id: 'rock-09', title: 'Black', artist: 'Pearl Jam', album: 'Ten', year: 1991, genre: 'Rock', bpm: 78,
@@ -121,10 +121,10 @@ export const SONG_CATALOG: Song[] = [
     character: 'Psicodelia pop colorida de bajo elástico y sintetizadores.',
   },
   {
-    id: 'pop-10', title: 'Ocean Eyes', artist: 'Billie Eilish', album: 'Don’t Smile at Me', year: 2016, genre: 'Pop', bpm: 145,
+    id: 'pop-10', title: 'Ocean Eyes', artist: 'Billie Eilish', album: 'Don’t Smile at Me', year: 2017, genre: 'Pop', bpm: 145,
     vector: { energy: 0.26, valence: 0.4, warmth: 0.3, brightness: 0.5, tension: 0.34, acousticness: 0.52 },
     cues: ['agua', 'frío', 'bruma', 'minimalista'],
-    character: 'Vocales etéreas flotando sobre tonos azulados y calma.',
+    character: 'Vocales etéreas flotando sobre tonos azulados y calma (sencillo subido en 2015, lanzamiento comercial en 2016; EP de 2017).',
   },
 
   // 3. INDIE (10)
@@ -197,10 +197,10 @@ export const SONG_CATALOG: Song[] = [
     character: 'Sintetizadores cinematográficos hechos para autopistas nocturnas.',
   },
   {
-    id: 'elec-02', title: 'Nightcall', artist: 'Kavinsky', album: 'OutRun', year: 2010, genre: 'Electrónica', bpm: 91,
+    id: 'elec-02', title: 'Nightcall', artist: 'Kavinsky', album: 'OutRun', year: 2013, genre: 'Electrónica', bpm: 91,
     vector: { energy: 0.64, valence: 0.28, warmth: 0.36, brightness: 0.22, tension: 0.82, acousticness: 0.02 },
     cues: ['nocturno', 'neón', 'urbano', 'frío'],
-    character: 'Synthwave oscuro con reflejos de lluvia y faros.',
+    character: 'Synthwave oscuro con reflejos de lluvia y faros (sencillo original de 2010; álbum OutRun de 2013).',
   },
   {
     id: 'elec-03', title: 'Veridis Quo', artist: 'Daft Punk', album: 'Discovery', year: 2001, genre: 'Electrónica', bpm: 112,
@@ -259,7 +259,7 @@ export const SONG_CATALOG: Song[] = [
     character: 'Piano sombrío y boom-bap documental de calle.',
   },
   {
-    id: 'hip-02', title: 'Nujabes — Feather', artist: 'Nujabes feat. Cise Starr & Akin', album: 'Modal Soul', year: 2005, genre: 'Hip-Hop', bpm: 92,
+    id: 'hip-02', title: 'Feather', artist: 'Nujabes feat. Cise Starr & Akin', album: 'Modal Soul', year: 2005, genre: 'Hip-Hop', bpm: 92,
     vector: { energy: 0.52, valence: 0.72, warmth: 0.74, brightness: 0.68, tension: 0.2, acousticness: 0.6 },
     cues: ['atardecer', 'naturaleza', 'cálido', 'bruma'],
     character: 'Jazz-hop poético, sereno y lleno de luz orgánica.',
@@ -357,10 +357,10 @@ export const SONG_CATALOG: Song[] = [
     character: 'Metales cálidos y suavidad atemporal de vinilo clásico.',
   },
   {
-    id: 'rnb-08', title: 'Good Days', artist: 'SZA', album: 'SOS', year: 2020, genre: 'R&B / Soul', bpm: 121,
+    id: 'rnb-08', title: 'Good Days', artist: 'SZA', album: 'SOS', year: 2022, genre: 'R&B / Soul', bpm: 121,
     vector: { energy: 0.54, valence: 0.68, warmth: 0.72, brightness: 0.72, tension: 0.28, acousticness: 0.44 },
     cues: ['luminoso', 'naturaleza', 'atardecer', 'bruma'],
-    character: 'R&B luminoso y flotante de guitarra cristalina.',
+    character: 'R&B luminoso y flotante de guitarra cristalina (sencillo original de 2020; álbum SOS de 2022).',
   },
   {
     id: 'rnb-09', title: 'Superstition', artist: 'Stevie Wonder', album: 'Talking Book', year: 1972, genre: 'R&B / Soul', bpm: 101,
@@ -457,7 +457,7 @@ export const SONG_CATALOG: Song[] = [
     character: 'Guitarra serena y beat analógico de tarde dorada.',
   },
   {
-    id: 'lofi-04', title: 'Avril 14th', artist: 'Aphex Twin', album: 'Drukqs', year: 2001, genre: 'Lo-Fi / Ambient', bpm: 158,
+    id: 'lofi-04', title: 'Avril 14th', artist: 'Aphex Twin', album: 'Drukqs', year: 2001, genre: 'Lo-Fi / Ambient', bpm: 79,
     vector: { energy: 0.18, valence: 0.5, warmth: 0.58, brightness: 0.58, tension: 0.22, acousticness: 0.96 },
     cues: ['minimalista', 'naturaleza', 'melancólico', 'bruma'],
     character: 'Piano íntimo, frágil y cristalino como lluvia fina.',
@@ -563,7 +563,7 @@ export const SONG_CATALOG: Song[] = [
 
   // 10. ALTERNATIVO / FOLK (10)
   {
-    id: 'folk-01', title: 'Holocene', artist: 'Bon Iver', album: 'Bon Iver', year: 2011, genre: 'Alternativo / Folk', bpm: 148,
+    id: 'folk-01', title: 'Holocene', artist: 'Bon Iver', album: 'Bon Iver', year: 2011, genre: 'Alternativo / Folk', bpm: 74,
     vector: { energy: 0.32, valence: 0.38, warmth: 0.48, brightness: 0.46, tension: 0.42, acousticness: 0.88 },
     cues: ['naturaleza', 'bruma', 'horizonte', 'melancólico'],
     character: 'Folk vasto y neblinoso que recuerda bosques y montañas.',
@@ -599,7 +599,7 @@ export const SONG_CATALOG: Song[] = [
     character: 'Honestidad alternativa agridulce con pulso constante.',
   },
   {
-    id: 'folk-07', title: 'Ojala', artist: 'Silvio Rodríguez', album: 'Al Final de Este Viaje', year: 1978, genre: 'Alternativo / Folk', bpm: 120,
+    id: 'folk-07', title: 'Ojalá', artist: 'Silvio Rodríguez', album: 'Al Final de Este Viaje', year: 1978, genre: 'Alternativo / Folk', bpm: 120,
     vector: { energy: 0.36, valence: 0.34, warmth: 0.66, brightness: 0.42, tension: 0.54, acousticness: 0.96 },
     cues: ['monocromo', 'melancólico', 'cálido', 'minimalista'],
     character: 'Trova clásica intensa, sobria y atemporal.',
